@@ -6,7 +6,7 @@
   "scripts": {
     "dev": "tsx watch src/server.ts",
     "typecheck": "tsc --noEmit",
-    "build": "tsc",
+    "build": "tsc && cp src/schema.graphql dist/schema.graphql",
     "start": "node dist/server.js"
   },
   "keywords": [],
@@ -16,5 +16,9 @@
     "@types/node": "^26.6.11",
     "tsx": "^4.23.15",
     "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "@apollo/server": "^5.5.4",
+    "graphql": "^16.15.0"
   }
 }
