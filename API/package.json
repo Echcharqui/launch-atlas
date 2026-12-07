@@ -1,0 +1,20 @@
+{
+  "name": "launch-atlas-api",
+  "version": "1.0.0",
+  "description": "The GraphQL backend for Launch Atlas.",
+  "main": "index.js",
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc",
+    "start": "node dist/server.js"
+  },
+  "keywords": [],
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}
