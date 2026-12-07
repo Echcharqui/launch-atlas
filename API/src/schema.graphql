@@ -1,0 +1,10 @@
+type Launchpad {
+  id: ID!
+  name: String!
+  location: String!
+}
+
+type Query {
+  launchpads: [Launchpad!]!
+  launchpad(id: ID!): Launchpad
+}
